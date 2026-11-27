@@ -1,0 +1,100 @@
+/* =========================================================
+   BuildKind Web — blog styles (blog index + every post)
+   Loaded after styles.css. Class names are blog-specific so
+   they never clash with the main stylesheet.
+   ========================================================= */
+
+/* ---------- Post meta line (hero) ---------- */
+.post-meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; font-size: .95rem; color: var(--slate); }
+.post-meta span { display: inline-flex; align-items: center; gap: 8px; }
+.post-meta svg { width: 16px; height: 16px; color: var(--blue); }
+
+/* ---------- Post layout: article + sidebar ---------- */
+.post-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; align-items: start; }
+@media (min-width: 960px) { .post-layout { grid-template-columns: minmax(0, 1fr) 320px; gap: 56px; } }
+
+.post-body { min-width: 0; max-width: 720px; font-size: 1.0625rem; line-height: 1.75; }
+.post-body h2 { font-size: 1.65rem; margin: 2.4rem 0 .8rem; scroll-margin-top: 110px; }
+.post-body h3 { font-size: 1.2rem; margin: 1.6rem 0 .4rem; }
+.post-body p { margin: 0 0 1.15rem; }
+.post-body ul { padding-left: 1.2rem; margin: 0 0 1.2rem; }
+.post-body li { margin-bottom: .55rem; }
+.post-body li::marker { color: var(--blue); }
+.post-body strong { color: var(--navy); font-weight: 600; }
+.post-body a { color: var(--blue); text-decoration: underline; text-underline-offset: 2px; }
+.post-body .post-lead { font-size: 1.2rem; color: var(--navy); }
+
+/* Images inside a post */
+.post-figure { margin: 2rem 0; }
+.post-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius, 14px); border: 1px solid var(--line); }
+.post-figure figcaption { font-size: .9rem; color: var(--slate); margin-top: .6rem; text-align: center; }
+
+/* Core Web Vitals style cards */
+.vitals { display: grid; gap: 16px; margin: 1.4rem 0 1.8rem; }
+@media (min-width: 700px) { .vitals { grid-template-columns: repeat(3, 1fr); } }
+.vital { background: var(--ice); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+.vital .abbr { font-family: var(--font-head); font-weight: 800; color: var(--blue); font-size: 1.4rem; }
+.post-body .vital h3 { margin: .2rem 0 .4rem; font-size: 1rem; }
+.post-body .vital p { margin: 0; font-size: .95rem; line-height: 1.55; }
+.post-body .vital .target { margin-top: .6rem; font-weight: 600; color: var(--navy); font-size: .92rem; }
+
+.post-callout { background: var(--ice); border-left: 4px solid var(--blue); border-radius: 0 14px 14px 0; padding: 18px 22px; margin: 1.8rem 0; color: var(--navy); }
+
+/* End-of-post CTA */
+.post-cta { background: var(--grad-deep); border-radius: 20px; padding: 36px 32px; margin: 2.6rem 0 0; color: #D6E2EF; text-align: center; }
+.post-body .post-cta h2 { color: #fff; margin: 0 0 .6rem; font-size: 1.6rem; }
+.post-body .post-cta p { margin: 0 0 1.4rem; }
+
+/* ---------- Sidebar ---------- */
+.post-side { display: flex; flex-direction: column; gap: 22px; font-size: .96rem; }
+@media (min-width: 960px) { .post-side { position: sticky; top: 110px; } }
+.side-card { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+.side-card h2 { font-size: 1.02rem; margin: 0 0 .8rem; }
+.side-card p { margin: 0 0 .9rem; line-height: 1.6; }
+.side-card ul { list-style: none; margin: 0; padding: 0; }
+.side-card li { margin: 0; border-top: 1px solid #E6EEF9; }
+.side-card li:first-child { border-top: 0; }
+.side-card li a { display: block; padding: 9px 0; color: var(--slate); font-size: .94rem; line-height: 1.45; }
+.side-card li a:hover { color: var(--blue); }
+.side-card--toc { background: var(--ice); }
+.side-card--cta { background: var(--navy); border-color: var(--navy); color: #CFE0F3; }
+.side-card--cta h2 { color: #fff; }
+.side-card--cta .btn { width: 100%; }
+
+.share { display: flex; flex-wrap: wrap; gap: 10px; }
+.share a, .share button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex: 1 1 calc(50% - 10px); min-width: 120px; min-height: 44px; padding: 10px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--ice); color: var(--navy); font: 500 .9rem var(--font-body); cursor: pointer; transition: background .2s, color .2s, border-color .2s; }
+.share a:hover, .share button:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
+.share svg { width: 16px; height: 16px; fill: currentColor; flex: none; }
+
+/* ---------- Blog index ---------- */
+.blog-toolbar { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; margin-bottom: 28px; }
+.blog-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.blog-chip { min-height: 44px; border: 1px solid var(--line); background: var(--white); color: var(--navy); font: 500 .92rem var(--font-body); padding: 8px 18px; border-radius: 999px; cursor: pointer; transition: all .2s; }
+.blog-chip:hover { border-color: var(--blue); color: var(--blue); }
+.blog-chip[aria-pressed="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+.blog-search { min-height: 44px; border: 1px solid var(--line); border-radius: 999px; padding: 9px 18px; font: 400 1rem var(--font-body); color: var(--navy); width: 100%; max-width: 300px; background: var(--white); }
+@media (max-width: 600px) { .blog-search { max-width: none; } }
+.blog-search:focus, .blog-chip:focus-visible { outline: 2px solid var(--sky); outline-offset: 2px; }
+
+.blog-grid { display: grid; gap: 28px; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .blog-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .blog-grid { grid-template-columns: repeat(3, 1fr); } }
+.post-card { position: relative; display: flex; flex-direction: column; background: var(--white); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; transition: transform .2s, box-shadow .2s; }
+.post-card:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(16, 42, 67, .12); }
+.post-card-img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--ice); }
+.post-card-body { padding: 22px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.post-card-cat { font-family: var(--font-head); font-weight: 700; font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; color: var(--blue); }
+.post-card h2 { font-size: 1.2rem; line-height: 1.3; }
+.post-card h2 a { color: var(--navy); }
+.post-card h2 a::after { content: ""; position: absolute; inset: 0; }
+.post-card p { margin: 0; font-size: .97rem; line-height: 1.6; }
+.post-card-meta { margin-top: auto; padding-top: 8px; font-size: .88rem; }
+.post-card-read { font-family: var(--font-head); font-weight: 700; color: var(--blue); font-size: .95rem; }
+@media (min-width: 1000px) {
+  .post-card.featured { grid-column: 1 / -1; flex-direction: row; }
+  .post-card.featured .post-card-img { aspect-ratio: auto; flex: 1 1 55%; width: 55%; min-height: 340px; }
+  .post-card.featured .post-card-body { flex: 1 1 45%; justify-content: center; padding: 36px; }
+  .post-card.featured h2 { font-size: 1.7rem; }
+}
+.blog-empty { display: none; text-align: center; padding: 48px 0; }
+.blog-coming { background: var(--ice); border-radius: 14px; padding: 28px; text-align: center; margin: 28px 0 0; color: var(--navy); }

@@ -6,3 +6,11 @@ Static HTML site. All pages live in `public/`.
 - Styles: `public/assets/styles.css` · Behaviour: `public/assets/main.js`
 - Preview locally: `npx serve public` then open http://localhost:3000
 - Deploy: push to GitHub (auto-deploys if connected in Cloudflare) or run `npx wrangler deploy`
+
+## Blog
+
+- Every post lives at `public/blog/<post-slug>/index.html` and is served at `/blog/<post-slug>/`.
+- Copy an existing post as the template. Blog styles: `public/assets/blog.css`.
+- Post images go in `public/assets/blog/<post-slug>.webp` (plus a `.jpg` copy for `og:image`).
+- For each new post: add a card at the top of `public/blog/index.html` (newest first, plus a category chip if it is new),
+  add it to the `blogPost` list in that page's structured data, and add its URL to `public/sitemap.xml`.

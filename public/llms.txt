@@ -20,6 +20,8 @@ BuildKind Web helps small businesses and entrepreneurs plan, build, improve, and
 ## Work and support
 
 - [Portfolio](https://buildkindweb.com/portfolio/): Examples of website design and development projects.
+- [Blog](https://buildkindweb.com/blog/): Plain-language website advice for small businesses on speed, SEO, and design.
+- [Is Your WordPress Site Too Slow?](https://buildkindweb.com/blog/wordpress-site-too-slow/): How site speed and Core Web Vitals affect rankings and enquiries, common causes of slow WordPress sites, and when a static site is the better choice.
 - [Frequently Asked Questions](https://buildkindweb.com/faq/): Answers about pricing, hosting, domains, WordPress, revisions, ownership, SEO, project timing, and maintenance.
 - [Contact / Project Inquiry](https://buildkindweb.com/contact/): Start a project discussion or request a quote.
 
