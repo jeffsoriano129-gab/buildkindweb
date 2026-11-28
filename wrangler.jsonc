@@ -10,11 +10,9 @@
     "html_handling": "auto-trailing-slash",   // serves about/index.html at /about/
     "not_found_handling": "404-page",         // uses public/404.html for missing pages
     "run_worker_first": ["/ph", "/ph/*", "/api/*"]  // run src/index.js for these paths only
-  }
-  // Blog read counter (src/index.js -> /api/views). Create the namespace in
-  // Cloudflare (Storage & Databases > KV > Create, name it "buildkindweb-views"),
-  // then uncomment this and paste its ID:
-  // ,"kv_namespaces": [
-  //   { "binding": "VIEWS", "id": "PASTE_KV_NAMESPACE_ID_HERE" }
-  // ]
+  },
+  // Blog read counter (src/index.js -> /api/views): KV namespace "buildkindweb-views"
+  "kv_namespaces": [
+    { "binding": "VIEWS", "id": "b98feac739104fa6a30470208ea489b7" }
+  ]
 }
