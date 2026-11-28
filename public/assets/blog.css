@@ -123,3 +123,7 @@
 .post-hero .crumbs span[aria-hidden] { color: #5B7A99; }
 .post-hero .post-meta { color: #A9C1DB; }
 .post-hero .post-meta svg { color: var(--sky); }
+
+/* ---------- Read counts (filled in by assets/blog.js) ---------- */
+.post-views[hidden] { display: none !important; }
+.post-views b { font-weight: inherit; }

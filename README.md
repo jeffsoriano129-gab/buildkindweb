@@ -15,3 +15,5 @@ Static HTML site. All pages live in `public/`.
 - Post images go in `public/assets/blog/<post-slug>.webp` (plus a `.jpg` copy for `og:image`).
 - For each new post: add a card at the top of `public/blog/index.html` (newest first, plus a category chip if it is new),
   add it to the `blogPost` list in that page's structured data, and add its URL to `public/sitemap.xml`.
+- Read counts: `public/assets/blog.js` calls the Worker at `/api/views` (`src/index.js`), which stores counts in the `VIEWS` KV namespace
+  (binding in `wrangler.jsonc`). Each post's meta line and each blog card carry a hidden `.post-views` element that the script fills in.
