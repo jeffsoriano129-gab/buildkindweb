@@ -24,6 +24,7 @@ BuildKind Web helps small businesses and entrepreneurs plan, build, improve, and
 - [Is Your WordPress Site Too Slow?](https://buildkindweb.com/blog/wordpress-site-too-slow/): How site speed and Core Web Vitals affect rankings and enquiries, common causes of slow WordPress sites, and when a static site is the better choice.
 - [5 Things Every Dental Clinic Website Needs](https://buildkindweb.com/blog/dental-clinic-website/): Booking, treatment pages, trust signals, results, speed, and local search for dental clinic websites.
 - [Why Your Contractor Website Isn't Getting You Calls](https://buildkindweb.com/blog/contractor-website-mistakes/): Six common contractor website mistakes and how to fix them.
+- [AI Can Build a WordPress Site in Minutes. So Why Do You Still Need a Human?](https://buildkindweb.com/blog/ai-and-wordpress/): Where AI helps with WordPress websites and where human review, accuracy, security, and accountability are still needed.
 - [Frequently Asked Questions](https://buildkindweb.com/faq/): Answers about pricing, hosting, domains, WordPress, revisions, ownership, SEO, project timing, and maintenance.
 - [Contact / Project Inquiry](https://buildkindweb.com/contact/): Start a project discussion or request a quote.
 
