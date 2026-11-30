@@ -9,7 +9,8 @@
 @import url("/assets/styles.css") layer(base);
 
 @layer reset {
-  #main, #main *, #main *::before, #main *::after { all: revert; }
+  /* SVG content is left alone: revert would also drop presentation attributes such as a path's d */
+  #main, #main :not(svg, svg *), #main :not(svg, svg *)::before, #main :not(svg, svg *)::after { all: revert; }
 }
 
 @layer home {
