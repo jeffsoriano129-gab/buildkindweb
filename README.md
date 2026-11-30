@@ -4,6 +4,7 @@ Static HTML site. All pages live in `public/`.
 
 - Edit header, footer & icons: `public/assets/layout.js`
 - Styles: `public/assets/styles.css` · Behaviour: `public/assets/main.js`
+- Homepage: `public/assets/home.css` (homepage-only design, scoped to `#main`; it imports styles.css in a lower cascade layer so the shared header/footer still apply). Images: `public/assets/img/`.
 - Preview locally: `npx serve public` then open http://localhost:3000
 - Deploy: push to GitHub (auto-deploys if connected in Cloudflare) or run `npx wrangler deploy`
 
