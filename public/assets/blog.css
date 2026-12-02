@@ -123,6 +123,8 @@
 .post-hero .crumbs span[aria-hidden] { color: #5B7A99; }
 .post-hero .post-meta { color: #A9C1DB; }
 .post-hero .post-meta svg { color: var(--sky); }
+.post-meta a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: currentColor; }
+.post-meta a:hover { color: #fff; }
 
 /* ---------- Read counts (filled in by assets/blog.js) ---------- */
 .post-views[hidden] { display: none !important; }

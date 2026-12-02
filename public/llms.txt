@@ -4,6 +4,20 @@
 
 BuildKind Web helps small businesses and entrepreneurs plan, build, improve, and maintain professional websites. Services include focused landing pages, multi-page business websites, WordPress builds using suitable page builders such as Elementor or Divi, static HTML, CSS, and JavaScript sites, website fixes, redesigns, migrations, and optional maintenance. The business works remotely with clients wherever they are. Project scope, price, timeline, and exclusions are confirmed in a written quote.
 
+## Key facts
+
+- Run by Jeff, a freelance web developer with more than 15 years of experience as a virtual assistant and web developer. Clients work directly with him, with no account managers or hand-offs.
+- Landing page: $299 USD, one-time development fee.
+- Business website: from $499 USD, one-time development fee; additional standard pages $50 USD each.
+- Website migration and fixes: from $100 USD.
+- Optional maintenance plans: Basic Care $39 USD/month, Business Care $69 USD/month, Priority Care $119 USD/month.
+- Payment: usually a 50% deposit to schedule the project and 50% before launch and final handover.
+- Platforms: WordPress (with page builders such as Elementor or Divi) and static HTML, CSS and JavaScript sites deployed on platforms such as Cloudflare Pages.
+- Clients own and pay for their own domain, hosting and third-party accounts where practical.
+- Basic on-page SEO setup is included in website packages; rankings are not guaranteed.
+- Process: inquiry form, 30-minute Zoom discovery call, written quote, agreement and deposit, build, preview and review, launch and handover.
+- Works remotely with clients worldwide. Prices are in USD.
+
 ## Company and process
 
 - [Homepage](https://buildkindweb.com/): Overview of BuildKind Web, its approach to small-business websites, and its core services.
