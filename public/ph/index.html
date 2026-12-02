@@ -259,7 +259,7 @@ footer .logo{color:#fff}
           <span class="cap">One responsive page, up to six sections, contact form and basic SEO setup.</span>
         </div>
       </div>
-      <div class="win w2"><b>₱12,000</b><span>Starter website · up to 5 pages</span></div>
+      <div class="win w2"><b>₱22,000</b><span>Business website · up to 10 pages</span></div>
       <div class="win w3">
         <div class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div>
         <div><b>Mobile ready</b><span>Phone, tablet, desktop</span></div>
@@ -296,7 +296,7 @@ footer .logo{color:#fff}
       <h2 class="sec-title">Choose the website that fits where your business is today.</h2>
       <p class="lead">Prices are the same on WordPress or static HTML when page count, features and design needs are comparable.</p>
     </div>
-    <div class="grid3">
+    <div class="grid2">
       <article class="card rv">
         <p class="name">Landing Page</p>
         <p class="price">₱5,000</p>
@@ -311,21 +311,7 @@ footer .logo{color:#fff}
         </ul>
         <a href="#enquire" class="btn2">Ask about this package</a>
       </article>
-      <article class="card featured rv" style="--d:.12s">
-        <span class="badge">Best starting point</span>
-        <p class="name">Starter Website</p>
-        <p class="price">₱12,000</p>
-        <p class="for">For startups, freelancers, home-based and small local businesses getting online.</p>
-        <ul class="chk">
-          <li>Up to five pages: Home, About, Services, Contact and one more</li>
-          <li>Consistent styling and navigation</li>
-          <li>Contact or inquiry form</li>
-          <li>Basic on-page SEO and metadata on every page</li>
-          <li>Two rounds of revisions</li>
-        </ul>
-        <a href="#enquire" class="btn">Ask about this package</a>
-      </article>
-      <article class="card rv" style="--d:.24s">
+      <article class="card rv" style="--d:.12s">
         <p class="name">Business Website</p>
         <p class="price">₱22,000</p>
         <p class="for">For growing and established businesses that need a more complete professional presence.</p>
@@ -517,7 +503,7 @@ footer .logo{color:#fff}
       <div class="fld"><label class="lbl" for="website">Current website URL<span class="opt">(optional)</span></label><input class="inp" id="website" name="Current website" type="url" inputmode="url" placeholder="https://"></div>
       <div class="two">
         <div class="fld"><label class="lbl" for="service">Service needed<span class="opt">(optional)</span></label>
-          <select class="inp" id="service" name="Service needed"><option value="">Please select…</option><option>Landing Page</option><option>Starter Website</option><option>Business Website</option><option>Website Migration</option><option>Website Fixes</option><option>Website Maintenance</option><option>Not sure yet</option></select></div>
+          <select class="inp" id="service" name="Service needed"><option value="">Please select…</option><option>Landing Page</option><option>Business Website</option><option>Website Migration</option><option>Website Fixes</option><option>Website Maintenance</option><option>Not sure yet</option></select></div>
         <div class="fld"><label class="lbl" for="budget">Estimated budget<span class="opt">(optional)</span></label>
           <select class="inp" id="budget" name="Estimated budget"><option value="">Please select…</option><option>Under ₱5,000</option><option>₱5,000–₱12,000</option><option>₱12,000–₱22,000</option><option>₱22,000+</option><option>Not sure yet</option></select></div>
       </div>
@@ -580,7 +566,7 @@ footer .logo{color:#fff}
     if(!valid){var first=f.querySelector('.invalid input, .invalid textarea, .invalid select');if(first)first.focus();return}
 
     b.disabled=true;b.textContent='Sending…';
-    // Email subject, e.g. "New project inquiry (Philippines): Starter Website – Dela Cruz Bakery"
+    // Email subject, e.g. "New project inquiry (Philippines): Business Website – Dela Cruz Bakery"
     var data=new FormData(f);
     var bits=[data.get('Service needed'),data.get('Business name')||data.get('name')].filter(Boolean);
     data.set('subject','New project inquiry (Philippines)'+(bits.length?': '+bits.join(' – '):''));

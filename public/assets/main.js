@@ -155,9 +155,9 @@
     const redirect = $('input[name="redirect"]', form);
     if (redirect && /^https?:/.test(location.protocol)) redirect.value = new URL(THANK_YOU, location.href).href;
 
-    // Pre-select a service from ?service=landing|starter|business|migration|fixes|maintenance
+    // Pre-select a service from ?service=landing|business|migration|fixes|maintenance
     const svc = new URLSearchParams(location.search).get('service');
-    const map = { landing: 'Landing Page', starter: 'Starter Website', business: 'Business Website', migration: 'Website Migration', fixes: 'Website Fixes', maintenance: 'Website Maintenance' };
+    const map = { landing: 'Landing Page', business: 'Business Website', migration: 'Website Migration', fixes: 'Website Fixes', maintenance: 'Website Maintenance' };
     const sel = $('#service', form);
     if (svc && map[svc] && sel) sel.value = map[svc];
 
@@ -182,7 +182,7 @@
       btn.disabled = true;
       btn.textContent = 'Sending…';
 
-      // Personalised email subject, e.g. "New project inquiry: Starter Website – Smith Landscaping"
+      // Personalised email subject, e.g. "New project inquiry: Business Website – Smith Landscaping"
       const data = new FormData(form);
       const bits = [data.get('Service needed'), data.get('Business name') || data.get('name')].filter(Boolean);
       data.set('subject', 'New project inquiry' + (bits.length ? ': ' + bits.join(' – ') : ''));
