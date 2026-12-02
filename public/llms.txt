@@ -13,7 +13,7 @@ BuildKind Web helps small businesses and entrepreneurs plan, build, improve, and
 ## Website design and development
 
 - [Website Design & Development](https://buildkindweb.com/services/website-design-development/): Responsive WordPress and static HTML website options, included project considerations, starting packages, and platform guidance.
-- [Services & Pricing](https://buildkindweb.com/services-pricing/): Landing page, starter website, and business website starting prices, plus scope notes and additional-service pricing.
+- [Services & Pricing](https://buildkindweb.com/services-pricing/): Landing page, business website, and website migration and fixes starting prices, plus scope notes and additional-service pricing.
 - [Additional Services](https://buildkindweb.com/services/additional-services/): Website fixes, redesigns, migrations, WordPress and page-builder support, on-page SEO setup, forms, page additions, and custom requests.
 - [Website Maintenance](https://buildkindweb.com/services/website-maintenance/): Optional care plans for eligible websites, including updates, backups, uptime monitoring, basic security checks, and minor content edits.
 
