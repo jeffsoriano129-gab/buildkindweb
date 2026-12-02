@@ -1090,6 +1090,7 @@ p { margin: 0 0 1em; }
 .faq-group > h2 .icon-box { margin: 0; width: 42px; height: 42px; border-radius: 12px; }
 .faq-group > h2 .icon-box svg { width: 20px; height: 20px; }
 .faq-a a { color: var(--blue); font-weight: 500; }
+.card p a { color: var(--blue); font-weight: 500; text-decoration: underline; text-underline-offset: 2px; } /* in-text links inside cards */
 
 /* Contact page */
 .contact-hero { padding: 150px 0 100px; }
